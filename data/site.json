@@ -927,7 +927,25 @@
   },
   "tg2fp459": {
    "intro": "",
-   "items": []
+   "items": [
+    {
+     "title": "Конспект уроку з елементами STEM технологій \"Нервова система людини\"",
+     "tag": "Інше",
+     "date": "2026-05-30",
+     "desc": "",
+     "link": "",
+     "file": {
+      "path": "files/682buex-konspekt-uroku-z-elementamy-stem-tekhnolohii-nervo.docx",
+      "name": "Конспект уроку з елементами STEM технологій Нервова система людини.docx",
+      "size": 23409,
+      "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+     },
+     "cover": {
+      "path": "covers/hq87l5u.jpg"
+     },
+     "id": "os4wmn1"
+    }
+   ]
   }
  },
  "tabs": [
