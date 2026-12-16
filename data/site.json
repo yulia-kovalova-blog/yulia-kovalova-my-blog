@@ -924,6 +924,10 @@
   "tth11vkc": {
    "intro": "",
    "items": []
+  },
+  "tg2fp459": {
+   "intro": "",
+   "items": []
   }
  },
  "tabs": [
@@ -991,6 +995,15 @@
    "icon": "star",
    "cover": null,
    "key": "tth11vkc"
+  },
+  {
+   "label": "Публікації",
+   "short": "",
+   "tagLabel": "Категорія",
+   "color": "mint",
+   "icon": "star",
+   "cover": null,
+   "key": "tg2fp459"
   }
  ],
  "site": {
